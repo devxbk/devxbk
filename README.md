@@ -18,7 +18,7 @@
 
 - 🔨 I’m currently working on a **GitHub Readme Generator Website**
 - 🌱 Currently exploring **React**, **MongoDB (Atlas)**, **Docker**, and **AWS Cloud Services**
-- 📫 Reach me at: **[Portfolio Website](https://abhijeetbhale.github.io/Portfolio/)**
+- 📫 Reach me at: **[Portfolio Website](https://devxbk.github.io/portfolio/)**
 - 🎯 Fun fact: *Doing coding just for funnnn :)))*
 
   
@@ -27,13 +27,13 @@
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://www.instagram.com/isocyanideisgood" target="_blank">
+  <a href="https://www.instagram.com/devxbk" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" />
   </a>
-  <a href="https://www.linkedin.com/in/abhijeetbhale7" target="_blank">
+  <a href="https://www.linkedin.com/in/devxbk" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
   </a>
-  <a href="mailto:abhijeetbhale7@gmail.com">
+  <a href="mailto:bobbydev08@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Gmail" />
   </a>
 </p>
@@ -68,12 +68,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=abhijeetBhale&theme=gruvbox&show_icons=true&hide_border=false&count_private=true" height="165px"/> -->
+  <img src="https://github-readme-stats.vercel.app/api?username=abhijeetBhale&theme=gruvbox&show_icons=true&hide_border=false&count_private=true" height="165px"/>
   <img src="https://streak-stats.demolab.com?user=abhijeetBhale&theme=gruvbox" height="165px"/>
 </p>
 
 <p align="center">
-  <!-- <img src="https://nirzak-streak-stats.vercel.app/?user=abhijeetBhale&theme=gruvbox&hide_border=false" /> -->
+  <img src="https://nirzak-streak-stats.vercel.app/?user=abhijeetBhale&theme=gruvbox&hide_border=false" />
 </p>
 
 ---
