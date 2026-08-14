@@ -30,7 +30,7 @@
   <a href="https://www.instagram.com/isocyanideisgood" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" />
   </a>
-  <a href="https://www.linkedin.com/in/abhijeetbhale7" target="_blank">
+  <a href="https://www.linkedin.com/in/devxbk" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
   </a>
   <a href="mailto:abhijeetbhale7@gmail.com">
