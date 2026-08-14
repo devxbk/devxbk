@@ -65,15 +65,23 @@
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhijeetBhale&theme=gruvbox&show_icons=true&hide_border=false&count_private=true" height="165px"/>
-  <img src="https://streak-stats.demolab.com?user=abhijeetBhale&theme=gruvbox" height="165px"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=devxbk&show_icons=true&theme=gruvbox&hide_border=true&count_private=true"
+    height="165"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=devxbk&theme=gruvbox&hide_border=true"
+    height="165"
+  />
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=abhijeetBhale&theme=gruvbox&hide_border=false" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=devxbk&layout=compact&theme=gruvbox&hide_border=true"
+  />
 </p>
 
 ---
