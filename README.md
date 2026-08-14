@@ -68,12 +68,24 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devxbk&show_icons=true&theme=gruvbox&hide_border=true" height="165" />
-  <img src="https://streak-stats.demolab.com?user=devxbk&theme=gruvbox&hide_border=true" height="165" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=devxbk&show_icons=true&theme=gruvbox&hide_border=true&rank_icon=github"
+    alt="GitHub Stats"
+    height="165"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=devxbk&theme=gruvbox&hide_border=true"
+    alt="GitHub Streak"
+    height="165"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devxbk&layout=compact&theme=gruvbox&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=devxbk&layout=compact&theme=gruvbox&hide_border=true&langs_count=8"
+    alt="Top Languages"
+    height="165"
+  />
 </p>
 
 ---
