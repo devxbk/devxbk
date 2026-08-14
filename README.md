@@ -7,7 +7,7 @@
 </p>
 
 <div align="center">
-  <a href="https://github.com/devxbk/portfolio/raw/main/assets/Bobby_Kumar_Resume.pdf" download="Bobby_Kumar_Resume.pdf">
+  <a href="https://raw.githubusercontent.com/devxbk/portfolio/main/assets/Bobby_Kumar_Resume.pdf" download="Bobby_Kumar_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-Download-blue?style=for-the-badge&logo=adobeacrobatreader" alt="Download Resume">
   </a>
 </div>
