@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Bobby Kumar</h1>
 <h3 align="center">Aspiring Full Stack Developer | Cloud Enthusiast | Photographer</h3>
-<h6 align="center">Hello, I am Abhijeet Bhale, a  Full Stack Software Engineer based in Indore, India. I specialize in developing creative, user-friendly, responsive, and minimalistic websites and web applications using modern technologies. I am passionate about crafting efficient and scalable solutions & collaborative environments. Feel free to connect with me to discuss exciting opportunities or potential collaborations.</h6>
+<h6 align="center">Hello, I am Bobby Kumar, a  Full Stack Software Engineer based in Amritsar, India. I specialize in developing creative, user-friendly, responsive, and minimalistic websites and web applications using modern technologies. I am passionate about crafting efficient and scalable solutions & collaborative environments. Feel free to connect with me to discuss exciting opportunities or potential collaborations.</h6>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&width=435&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Cloud+%7C+Docker+%7C+DevOps+Learner;Photography+%7C+Design+Lover" alt="Typing SVG" />
 </p>
 
 <div align="center">
-  <a href="https://github.com/abhijeetBhale/Portfolio/raw/68117ed6c8be9339df6d9f1975d61537b6849df3/assets/Abhijeet%20Bhale%20Resume%20Updated%20300925.pdf" download="Abhijeet_Bhale_Resume.pdf">
+  <a href="https://github.com/devxbk/portfolio/raw/68117ed6c8be9339df6d9f1975d61537b6849df3/assets/Abhijeet%20Bhale%20Resume%20Updated%20300925.pdf" download="Bobby_Kumar_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-Download-blue?style=for-the-badge&logo=adobeacrobatreader" alt="Download Resume">
   </a>
 </div>
@@ -30,7 +30,7 @@
   <a href="https://www.instagram.com/isocyanideisgood" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" alt="Instagram" />
   </a>
-  <a href="https://www.linkedin.com/in/devxbk" target="_blank">
+  <a href="https://www.linkedin.com/in/abhijeetbhale7" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
   </a>
   <a href="mailto:abhijeetbhale7@gmail.com">
