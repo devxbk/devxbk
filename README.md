@@ -66,9 +66,15 @@
 ---
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=devxbk&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=devxbk&theme=highcontrast&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=devxbk&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=devxbk&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true" height="165px"/>
+
+  <img src="https://streak-stats.demolab.com/?user=devxbk&theme=highcontrast&hide_border=false" height="165px"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=devxbk&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
+</p>
 
 ---
 
