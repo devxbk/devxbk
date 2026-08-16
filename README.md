@@ -99,7 +99,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&width=435&lines=@devxbk;bobbydev08@gmail.com;Bobby+Kumar ✌️👨‍💻" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&width=435&lines=@devxbk+%7C+@cam;bobbydev08@gmail.com;Bobby+Kumar ✌️👨‍💻" alt="Typing SVG" />
 </p>
 
 <!-- Made with ❤️ by Bobby Kumar -->
