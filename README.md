@@ -65,19 +65,7 @@
 
 ---
 
-# 📊 GitHub Stats:
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=devxbk&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true" height="165px"/>
-
-  <img src="https://streak-stats.demolab.com/?user=devxbk&theme=gruvbox&hide_border=false" height="165px"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devxbk&icon=0&color=0"/>
-</p>
-
----
 
 ### 🧩 Contribution Graph
 
