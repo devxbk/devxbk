@@ -66,6 +66,7 @@
 ---
 
 # 📊 GitHub Stats:
+
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=devxbk&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true" height="165px"/>
 
@@ -87,17 +88,18 @@
 ---
 
 ### ✍️ Dev Quote
+
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhijeetBhale&label=Profile%20views&color=0e75b6&style=flat" alt="abhijeetBhale" />
+  <img src="https://komarev.com/ghpvc/?username=devxbk&label=Profile%20views&color=0e75b6&style=flat" alt="abhijeetBhale" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&width=435&lines=@isocyanideisgood+%7C+@cam_worldd;abhijeetbhale7@gmail.com;Abhijeet+Bhale✌️👨‍💻" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&width=435&lines=@devxbk+%7C+@cam_worldd;bobbydev08@gmail.com;Bobby+Kumar✌️👨‍💻" alt="Typing SVG" />
 </p>
 
-<!-- Made with ❤️ by Abhijeet Bhale -->
+<!-- Made with ❤️ by Bobby Kumar -->
