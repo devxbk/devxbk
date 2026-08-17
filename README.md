@@ -19,9 +19,8 @@
 - 🔨 I’m currently working on a **GitHub Readme Generator Website**
 - 🌱 Currently exploring **React**, **MongoDB (Atlas)**, **Docker**, and **AWS Cloud Services**
 - 📫 Reach me at: **[Portfolio Website](https://devxbk.github.io/portfolio/)**
-- 🎯 Fun fact: *Doing coding just for funnnn :)))*
+- 🎯 Fun fact: _Doing coding just for funnnn :)))_
 
-  
 ---
 
 ### 🌐 Connect With Me
@@ -43,24 +42,31 @@
 ### 💻 Tech Stack
 
 #### 🚀 Languages
+
 [![My Skills - Languages](https://skillicons.dev/icons?i=js,cs,c)](https://skillicons.dev)
 
 #### 🧑‍🎨 Frontend
+
 [![My Skills - Frontend](https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite,figma)](https://skillicons.dev)
 
-#### 🧠 Backend 
+#### 🧠 Backend
+
 [![My Skills - Backend](https://skillicons.dev/icons?i=nodejs,express,postman,npm)](https://skillicons.dev)
 
 #### 📦 Database
+
 [![My Skills - Database](https://skillicons.dev/icons?i=mongodb,sqlite)](https://skillicons.dev)
 
 #### ☁️ Cloud
+
 [![My Skills - Cloud](https://skillicons.dev/icons?i=aws,docker,netlify,vercel)](https://skillicons.dev)
 
 #### 🖼️ Creative Tools
+
 [![My Skills - C.Tools](https://skillicons.dev/icons?i=vscode,ps)](https://skillicons.dev)
 
 #### 📊 ML & Data Tools
+
 [![My Skills -ML & Data Tools](https://skillicons.dev/icons?i=matlab)](https://skillicons.dev)
 
 ---
@@ -92,7 +98,6 @@
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
-
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=devxbk&label=Profile%20views&color=0e75b6&style=flat" alt="abhijeetBhale" />
