@@ -100,7 +100,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devxbk&label=Profile%20views&color=0e75b6&style=flat" alt="abhijeetBhale" />
+  <img src="https://komarev.com/ghpvc/?username=devxbk&label=Profile%20views&color=0e75b6&style=flat" alt="devxbk"/>
 </p>
 
 <p align="center">
